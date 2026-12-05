@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhinav CV — ECE Student at GCEK</title>
+  <meta name="description" content="Official personal portfolio of Abhinav CV, Electronics and Communication Engineering (ECE) student at Government College of Engineering Kannur (GCEK)." />
+  <meta name="author" content="Abhinav CV" />
+  <meta property="og:title" content="Abhinav CV — ECE Student at GCEK" />
+  <meta property="og:description" content="Personal portfolio of Abhinav CV, ECE student at Government College of Engineering Kannur (GCEK) focusing on VLSI and Digital Design." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://abhinav-cv-2.github.io" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abhinav CV",
+    "jobTitle": "Electronics and Communication Engineering Student",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Government College of Engineering Kannur"
+    },
+    "knowsAbout": [
+      "Electronics and Communication Engineering",
+      "VLSI Design",
+      "Digital Design"
+    ],
+    "url": "https://abhinav-cv-2.github.io",
+    "sameAs": [
+      "https://www.linkedin.com/in/abhinav-cv-b531923b5",
+      "https://www.instagram.com/_abhinav_cv",
+      "https://github.com/Abhinav-cv-2"
+    ]
+  }
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+      padding: 2rem 1.25rem;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    .badge {
+      display: inline-block;
+      background: #0284c7;
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    .subtitle { color: #94a3b8; font-size: 1.05rem; margin-bottom: 1.5rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .links a {
+      text-decoration: none;
+      color: #f8fafc;
+      background: #334155;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    .links a:hover { background: #0284c7; }
+    h2 { font-size: 1.25rem; margin-bottom: 0.75rem; color: #38bdf8; }
+    p { color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <span class="badge">Kannur, Kerala • GCEK</span>
+      <h1>Abhinav CV</h1>
+      <p class="subtitle">ECE Student at Government College of Engineering Kannur | VLSI &amp; Digital Design Enthusiast</p>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/abhinav-cv-b531923b5" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/_abhinav_cv" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://github.com/Abhinav-cv-2" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="card">
+      <h2>About Me</h2>
+      <p>
+        I am Abhinav CV, an Electronics and Communication Engineering (ECE) student at Government College of Engineering Kannur (GCEK), Kerala.
+        My primary interests include VLSI design, digital electronics, and building practical hardware-software systems.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
